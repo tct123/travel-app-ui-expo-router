@@ -29,13 +29,7 @@
     "plugins": [
       "expo-router",
       "expo-splash-screen",
-      "expo-web-browser",
-      "@react-native-vector-icons/material-design-icons",
-      "@react-native-vector-icons/ionicons",
-      "@react-native-vector-icons/fontawesome",
-      "@react-native-vector-icons/fontawesome5",
-      "@react-native-vector-icons/material-icons",
-      "@react-native-vector-icons/feather"
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true

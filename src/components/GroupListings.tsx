@@ -1,11 +1,11 @@
-import Ionicons from "@react-native-vector-icons/ionicons/static";
+import Ionicons from "@react-native-vector-icons/ionicons";
 import {
-  FlatList,
-  Image,
-  ListRenderItem,
-  StyleSheet,
-  Text,
-  View,
+    FlatList,
+    Image,
+    ListRenderItem,
+    StyleSheet,
+    Text,
+    View,
 } from "react-native";
 import Colors from "../constants/Colors";
 import { GroupType } from "../types/groupType";

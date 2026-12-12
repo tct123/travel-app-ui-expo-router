@@ -1,11 +1,11 @@
-import MaterialCommunityIcons from "@react-native-vector-icons/material-design-icons/static";
+import MaterialCommunityIcons from "@react-native-vector-icons/material-design-icons";
 import { useRef, useState } from "react";
 import {
-  ScrollView,
-  StyleSheet,
-  Text,
-  TouchableOpacity,
-  View,
+    ScrollView,
+    StyleSheet,
+    Text,
+    TouchableOpacity,
+    View,
 } from "react-native";
 import Colors from "../constants/Colors";
 import destinationCategories from "../data/categories";

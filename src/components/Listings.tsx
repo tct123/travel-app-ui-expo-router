@@ -1,5 +1,5 @@
-import FontAwesome5 from "@react-native-vector-icons/fontawesome5/static";
-import Ionicons from "@react-native-vector-icons/ionicons/static";
+import FontAwesome5 from "@react-native-vector-icons/fontawesome5";
+import Ionicons from "@react-native-vector-icons/ionicons";
 import { Link } from "expo-router";
 import { useEffect, useState } from "react";
 import {
@@ -52,6 +52,7 @@ const Listings = ({ listings, category }: Props) => {
             >
               <View style={{ flexDirection: "row", alignItems: "center" }}>
                 <FontAwesome5
+                  iconStyle="solid"
                   name="map-marker-alt"
                   size={18}
                   color={Colors.primaryColor}

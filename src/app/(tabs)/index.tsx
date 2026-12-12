@@ -1,15 +1,15 @@
-import Ionicons from "@react-native-vector-icons/ionicons/static";
-import { useHeaderHeight } from "expo-router/react-navigation";
+import Ionicons from "@react-native-vector-icons/ionicons";
 import { Stack } from "expo-router";
+import { useHeaderHeight } from "expo-router/react-navigation";
 import { useState } from "react";
 import {
-  Image,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View,
+    Image,
+    ScrollView,
+    StyleSheet,
+    Text,
+    TextInput,
+    TouchableOpacity,
+    View,
 } from "react-native";
 import CategoryButtons from "../../components/CategoryButtons";
 import GroupListings from "../../components/GroupListings";

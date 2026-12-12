@@ -1,6 +1,6 @@
-import FontAwesome from "@react-native-vector-icons/fontawesome/static";
-import Ionicons from "@react-native-vector-icons/ionicons/static";
-import MaterialIcons from "@react-native-vector-icons/material-icons/static";
+import FontAwesome from "@react-native-vector-icons/fontawesome";
+import Ionicons from "@react-native-vector-icons/ionicons";
+import MaterialIcons from "@react-native-vector-icons/material-icons";
 import { Tabs } from "expo-router";
 import { View } from "react-native";
 import Colors from "../../constants/Colors";

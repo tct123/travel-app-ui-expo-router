@@ -1,7 +1,7 @@
-import Feather from "@react-native-vector-icons/feather/static";
-import FontAwesome from "@react-native-vector-icons/fontawesome/static";
-import FontAwesome5 from "@react-native-vector-icons/fontawesome5/static";
-import Ionicons from "@react-native-vector-icons/ionicons/static";
+import Feather from "@react-native-vector-icons/feather";
+import FontAwesome from "@react-native-vector-icons/fontawesome";
+import FontAwesome5 from "@react-native-vector-icons/fontawesome5";
+import Ionicons from "@react-native-vector-icons/ionicons";
 import { Stack, useLocalSearchParams, useRouter } from "expo-router";
 import {
   Dimensions,
@@ -116,7 +116,7 @@ const ListingDetails = () => {
             <Text style={styles.listingName}>{listing.name}</Text>
             <View style={styles.listingLocationWrapper}>
               <FontAwesome5
-                iconStyle="regular"
+                iconStyle="solid"
                 name="map-marker-alt"
                 size={18}
                 color={Colors.primaryColor}
