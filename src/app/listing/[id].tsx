@@ -83,7 +83,7 @@ const ListingDetails = () => {
           ),
           headerRight: () => (
             <TouchableOpacity
-              onPress={() => {}}
+              onPress={() => { }}
               style={{
                 backgroundColor: "rgba(255, 255, 255, 0.5)",
                 borderRadius: 10,
@@ -116,6 +116,7 @@ const ListingDetails = () => {
             <Text style={styles.listingName}>{listing.name}</Text>
             <View style={styles.listingLocationWrapper}>
               <FontAwesome5
+                iconStyle="regular"
                 name="map-marker-alt"
                 size={18}
                 color={Colors.primaryColor}
@@ -155,7 +156,7 @@ const ListingDetails = () => {
                 <View>
                   <Text style={styles.highlightTxt}>Rating</Text>
                   <Text style={styles.highlightTxtVal}>
-                    {listing.rating} 
+                    {listing.rating}
                   </Text>
                 </View>
               </View>
@@ -168,12 +169,12 @@ const ListingDetails = () => {
 
       <Animated.View style={styles.footer} entering={SlideInDown.delay(200)}>
         <TouchableOpacity
-          onPress={() => {}}
+          onPress={() => { }}
           style={[styles.footerBtn, styles.footerBookBtn]}
         >
           <Text style={styles.footerBtnTxt}>Book Now</Text>
         </TouchableOpacity>
-        <TouchableOpacity onPress={() => {}} style={styles.footerBtn}>
+        <TouchableOpacity onPress={() => { }} style={styles.footerBtn}>
           <Text style={styles.footerBtnTxt}>${listing.price}</Text>
         </TouchableOpacity>
       </Animated.View>
