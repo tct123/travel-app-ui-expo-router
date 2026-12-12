@@ -1,9 +1,7 @@
-import {
-  Feather,
-  FontAwesome,
-  FontAwesome5,
-  Ionicons,
-} from "@expo/vector-icons";
+import Feather from "@react-native-vector-icons/feather/static";
+import FontAwesome from "@react-native-vector-icons/fontawesome/static";
+import FontAwesome5 from "@react-native-vector-icons/fontawesome5/static";
+import Ionicons from "@react-native-vector-icons/ionicons/static";
 import { Stack, useLocalSearchParams, useRouter } from "expo-router";
 import {
   Dimensions,

@@ -1,4 +1,5 @@
-import { FontAwesome5, Ionicons } from "@expo/vector-icons";
+import FontAwesome5 from "@react-native-vector-icons/fontawesome5/static";
+import Ionicons from "@react-native-vector-icons/ionicons/static";
 import { Link } from "expo-router";
 import { useEffect, useState } from "react";
 import {
